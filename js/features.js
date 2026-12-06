@@ -59,7 +59,7 @@
     const level = n === 0 ? 0 : n <= 3 ? 1 : 2;
     const unsigned = c.status === 'unsigned';
     const label = [
-      'مريح',
+      'ما لقينا بنود تستاهل سؤال',
       'فيه نقاط تستاهل سؤال',
       unsigned ? 'راجع قبل التوقيع' : 'راجع بنودك المهمة',
     ][level];

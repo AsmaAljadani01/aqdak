@@ -43,7 +43,7 @@
       h('section', { class: 'lp-cta' },
         h('h2', { class: 'lp-h' }, 'جاهز تفهم عقدك؟'),
         h('p', {}, 'ابدأ الحين، وما تحتاج تكتب شي.'),
-        h('button', { type: 'button', class: 'btn btn-light', onclick: go }, AQ.store.email ? 'ارجع لعقودك' : 'ابدأ')),
+        h('button', { type: 'button', class: 'btn btn-light', onclick: go }, AQ.store.email ? 'رجوع لعقودي' : 'ابدأ')),
       h('p', { class: 'muted-c lp-disc' }, AQ.DISCLAIMER));
   }
 
